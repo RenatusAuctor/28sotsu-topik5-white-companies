@@ -1,0 +1,1699 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>28卒・韓国語（TOPIK 5級）を活かせる 1都3県ホワイト企業リスト</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Shippori+Mincho:wght@600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-page: #F7F8FA;
+      --bg-surface: #FFFFFF;
+      --bg-subtle: #F1F5F9;
+      --ink-primary: #14213D;
+      --ink-secondary: #4A5568;
+      --ink-muted: #64748B;
+      --border-muted: #E2E8F0;
+      --border-strong: #CBD5E1;
+      --accent-blue: #1D4ED8;
+      --accent-blue-soft: #EFF6FF;
+      --accent-teal: #0F766E;
+      --accent-teal-soft: #F0FDFA;
+      --accent-amber: #B45309;
+      --accent-amber-soft: #FFFBEB;
+      --accent-indigo: #4338CA;
+      --accent-indigo-soft: #EEF2FF;
+      --accent-emerald: #047857;
+      --accent-emerald-soft: #ECFDF5;
+      --accent-star: #D97706;
+      --radius-sm: 4px;
+      --radius-md: 8px;
+      --radius-lg: 10px;
+      --font-sans: "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Yu Gothic", "Meiryo", sans-serif;
+      --font-serif: "Shippori Mincho", "Hiragino Mincho ProN", "Yu Mincho", serif;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: var(--bg-page);
+      color: var(--ink-primary);
+      font-family: var(--font-sans);
+      font-size: 14px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .page-shell {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 36px 24px 64px;
+    }
+
+    /* Header */
+    .hero-header {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-muted);
+      border-top: 4px solid var(--ink-primary);
+      border-radius: var(--radius-md);
+      padding: 28px 32px;
+      margin-bottom: 20px;
+    }
+
+    .hero-title {
+      font-family: var(--font-serif);
+      font-weight: 700;
+      font-size: clamp(1.5rem, 2.6vw, 2.05rem);
+      line-height: 1.35;
+      letter-spacing: -0.01em;
+      margin: 0 0 16px;
+      color: var(--ink-primary);
+    }
+
+    .profile-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 0 0 16px;
+      padding: 0;
+      list-style: none;
+    }
+
+    .profile-tag {
+      display: inline-flex;
+      align-items: center;
+      padding: 4px 11px;
+      font-size: 12.5px;
+      font-weight: 500;
+      color: var(--ink-primary);
+      background-color: var(--bg-subtle);
+      border: 1px solid var(--border-muted);
+      border-radius: var(--radius-sm);
+    }
+
+    .positioning-note {
+      margin: 0 0 22px;
+      max-width: 78ch;
+      color: var(--ink-secondary);
+      font-size: 14px;
+      line-height: 1.75;
+    }
+
+    /* Dynamic KPI Strip */
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px;
+      border-top: 1px solid var(--border-muted);
+      padding-top: 18px;
+    }
+
+    .kpi-card {
+      padding: 10px 14px;
+      background-color: var(--bg-page);
+      border: 1px solid var(--border-muted);
+      border-radius: var(--radius-sm);
+    }
+
+    .kpi-label {
+      display: block;
+      font-size: 12px;
+      color: var(--ink-muted);
+      margin-bottom: 4px;
+    }
+
+    .kpi-value {
+      display: block;
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--ink-primary);
+      font-variant-numeric: tabular-nums;
+      line-height: 1.25;
+    }
+
+    .kpi-unit {
+      font-size: 12.5px;
+      font-weight: 500;
+      color: var(--ink-secondary);
+      margin-left: 2px;
+    }
+
+    /* Filter Toolbar */
+    .controls-panel {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-muted);
+      border-radius: var(--radius-md);
+      padding: 18px 22px;
+      margin-bottom: 18px;
+    }
+
+    .category-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--border-muted);
+      margin-bottom: 14px;
+    }
+
+    .tab-btn {
+      appearance: none;
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-sm);
+      padding: 7px 14px;
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--ink-secondary);
+      cursor: pointer;
+      transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .tab-btn:hover {
+      border-color: var(--accent-blue);
+      color: var(--accent-blue);
+    }
+
+    .tab-btn.is-active {
+      background-color: var(--accent-blue);
+      border-color: var(--accent-blue);
+      color: #FFFFFF;
+      font-weight: 700;
+    }
+
+    .tab-count {
+      margin-left: 4px;
+      font-size: 12px;
+      opacity: 0.85;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .filter-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .chip-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .chip-btn {
+      appearance: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      background-color: var(--bg-page);
+      border: 1px solid var(--border-strong);
+      border-radius: 999px;
+      padding: 5px 13px;
+      font-family: inherit;
+      font-size: 12.5px;
+      font-weight: 500;
+      color: var(--ink-secondary);
+      cursor: pointer;
+      transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+    }
+
+    .chip-btn:hover {
+      border-color: var(--ink-primary);
+      color: var(--ink-primary);
+    }
+
+    .chip-btn[aria-pressed="true"] {
+      background-color: var(--accent-blue-soft);
+      border-color: var(--accent-blue);
+      color: var(--accent-blue);
+      font-weight: 700;
+    }
+
+    .chip-btn.chip-teal[aria-pressed="true"] {
+      background-color: var(--accent-teal-soft);
+      border-color: var(--accent-teal);
+      color: var(--accent-teal);
+    }
+
+    .chip-btn.chip-star[aria-pressed="true"] {
+      background-color: var(--accent-amber-soft);
+      border-color: var(--accent-star);
+      color: var(--accent-amber);
+    }
+
+    .search-sort-group {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      flex: 1 1 auto;
+      justify-content: flex-end;
+    }
+
+    .search-input {
+      min-width: 230px;
+      flex: 0 1 280px;
+      padding: 7px 11px;
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-sm);
+      font-family: inherit;
+      font-size: 13px;
+      color: var(--ink-primary);
+      background-color: var(--bg-surface);
+    }
+
+    .search-input::placeholder {
+      color: var(--ink-muted);
+    }
+
+    .sort-select {
+      padding: 7px 10px;
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-sm);
+      font-family: inherit;
+      font-size: 13px;
+      color: var(--ink-primary);
+      background-color: var(--bg-surface);
+      cursor: pointer;
+    }
+
+    .reset-btn {
+      appearance: none;
+      padding: 7px 12px;
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-sm);
+      background-color: var(--bg-surface);
+      font-family: inherit;
+      font-size: 12.5px;
+      font-weight: 500;
+      color: var(--ink-secondary);
+      cursor: pointer;
+    }
+
+    .reset-btn:hover {
+      background-color: var(--bg-subtle);
+      color: var(--ink-primary);
+    }
+
+    button:focus-visible,
+    input:focus-visible,
+    select:focus-visible {
+      outline: 2px solid var(--accent-blue);
+      outline-offset: 2px;
+    }
+
+    /* Table Surface */
+    .table-card {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-muted);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      margin-bottom: 16px;
+    }
+
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+    }
+
+    table.company-table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+      table-layout: fixed;
+    }
+
+    .company-table thead th {
+      background-color: var(--bg-subtle);
+      color: var(--ink-primary);
+      font-size: 12px;
+      font-weight: 700;
+      padding: 12px 12px;
+      border-bottom: 2px solid var(--border-strong);
+      white-space: nowrap;
+      vertical-align: middle;
+    }
+
+    .company-table thead th.is-sorted {
+      color: var(--accent-blue);
+      border-bottom-color: var(--accent-blue);
+    }
+
+    .company-table tbody tr {
+      border-bottom: 1px solid var(--border-muted);
+      transition: background-color 0.12s ease;
+    }
+
+    .company-table tbody tr:last-child {
+      border-bottom: none;
+    }
+
+    .company-table tbody tr:hover {
+      background-color: #F8FAFC;
+    }
+
+    .company-table tbody tr.is-bookmarked {
+      background-color: #FEFCE8;
+    }
+
+    .company-table tbody tr.is-bookmarked:hover {
+      background-color: #FEF9C3;
+    }
+
+    .company-table tbody td {
+      padding: 14px 12px;
+      vertical-align: top;
+      font-size: 13.5px;
+      color: var(--ink-primary);
+      word-wrap: break-word;
+    }
+
+    /* Column widths on desktop */
+    .col-star { width: 44px; text-align: center; }
+    .col-name { width: 17%; }
+    .col-hq { width: 9%; }
+    .col-start { width: 12%; }
+    .col-salary { width: 14%; }
+    .col-overtime { width: 12%; }
+    .col-points { width: 23%; }
+    .col-tier { width: 13%; }
+
+    .star-btn {
+      appearance: none;
+      background: transparent;
+      border: 1px solid transparent;
+      border-radius: var(--radius-sm);
+      width: 30px;
+      height: 30px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 17px;
+      line-height: 1;
+      cursor: pointer;
+      color: #CBD5E1;
+      transition: color 0.12s ease, transform 0.12s ease;
+    }
+
+    .star-btn:hover {
+      color: var(--accent-star);
+      transform: scale(1.08);
+    }
+
+    .star-btn[aria-pressed="true"] {
+      color: var(--accent-star);
+    }
+
+    .company-name {
+      font-weight: 700;
+      font-size: 14.5px;
+      color: var(--ink-primary);
+      display: block;
+      margin-bottom: 4px;
+    }
+
+    .cat-pill {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 500;
+      color: var(--ink-secondary);
+      background-color: var(--bg-subtle);
+      border: 1px solid var(--border-muted);
+      border-radius: var(--radius-sm);
+      padding: 1px 7px;
+    }
+
+    .num-main {
+      font-variant-numeric: tabular-nums;
+      font-weight: 700;
+      display: block;
+      color: var(--ink-primary);
+    }
+
+    .num-sub {
+      font-size: 11.5px;
+      color: var(--ink-muted);
+      display: block;
+      margin-top: 2px;
+      line-height: 1.4;
+    }
+
+    /* Overtime Meter */
+    .ot-text {
+      font-variant-numeric: tabular-nums;
+      font-weight: 700;
+      font-size: 13px;
+      display: block;
+      margin-bottom: 5px;
+    }
+
+    .ot-track {
+      width: 100%;
+      height: 6px;
+      background-color: var(--bg-subtle);
+      border-radius: 999px;
+      overflow: hidden;
+    }
+
+    .ot-fill {
+      height: 100%;
+      border-radius: 999px;
+      background-color: var(--accent-blue);
+    }
+
+    .ot-fill.is-low {
+      background-color: var(--accent-teal);
+    }
+
+    .ot-fill.is-high {
+      background-color: var(--accent-amber);
+    }
+
+    .points-text {
+      margin: 0;
+      font-size: 13px;
+      color: var(--ink-secondary);
+      line-height: 1.6;
+    }
+
+    .badge-stack {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 5px;
+    }
+
+    .tier-badge {
+      display: inline-block;
+      padding: 2px 8px;
+      font-size: 11.5px;
+      font-weight: 700;
+      border-radius: var(--radius-sm);
+      border: 1px solid transparent;
+      white-space: nowrap;
+    }
+
+    .tier-challenge {
+      color: var(--accent-amber);
+      background-color: var(--accent-amber-soft);
+      border-color: #FDE68A;
+    }
+
+    .tier-fit {
+      color: var(--accent-indigo);
+      background-color: var(--accent-indigo-soft);
+      border-color: #C7D2FE;
+    }
+
+    .tier-likely {
+      color: var(--accent-emerald);
+      background-color: var(--accent-emerald-soft);
+      border-color: #A7F3D0;
+    }
+
+    .feature-pill {
+      display: inline-block;
+      padding: 2px 7px;
+      font-size: 11px;
+      font-weight: 500;
+      border-radius: var(--radius-sm);
+      color: var(--accent-teal);
+      background-color: var(--accent-teal-soft);
+      border: 1px solid #99F6E4;
+      white-space: nowrap;
+    }
+
+    .empty-state {
+      padding: 48px 24px;
+      text-align: center;
+      color: var(--ink-secondary);
+    }
+
+    .empty-state p {
+      margin: 0 0 14px;
+    }
+
+    /* Nexon Note Box */
+    .note-box {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-muted);
+      border-left: 4px solid var(--accent-blue);
+      border-radius: var(--radius-sm);
+      padding: 14px 18px;
+      margin-bottom: 28px;
+      font-size: 13.5px;
+      color: var(--ink-secondary);
+    }
+
+    .note-box strong {
+      color: var(--ink-primary);
+    }
+
+    /* Action Plan & Pitch Section */
+    .strategy-section {
+      display: grid;
+      grid-template-columns: 1.35fr 1fr;
+      gap: 20px;
+      margin-bottom: 24px;
+    }
+
+    .strategy-panel {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-muted);
+      border-radius: var(--radius-md);
+      padding: 24px 26px;
+    }
+
+    .section-heading {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--ink-primary);
+      margin: 0 0 16px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--border-muted);
+    }
+
+    .step-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .step-item {
+      display: grid;
+      grid-template-columns: 36px 1fr;
+      gap: 12px;
+      align-items: start;
+    }
+
+    .step-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 32px;
+      height: 32px;
+      border-radius: var(--radius-sm);
+      background-color: var(--ink-primary);
+      color: #FFFFFF;
+      font-size: 12.5px;
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+      margin-top: 2px;
+    }
+
+    .step-title {
+      font-weight: 700;
+      font-size: 14px;
+      color: var(--ink-primary);
+      margin: 0 0 3px;
+    }
+
+    .step-desc {
+      margin: 0;
+      font-size: 13px;
+      color: var(--ink-secondary);
+      line-height: 1.6;
+    }
+
+    .pitch-quote {
+      margin: 0 0 14px;
+      padding: 16px 18px;
+      background-color: var(--bg-page);
+      border-left: 3px solid var(--accent-teal);
+      border-radius: var(--radius-sm);
+      font-size: 13.5px;
+      line-height: 1.75;
+      color: var(--ink-primary);
+    }
+
+    .pitch-tips {
+      margin: 0;
+      padding-left: 18px;
+      font-size: 13px;
+      color: var(--ink-secondary);
+      line-height: 1.65;
+    }
+
+    .pitch-tips li + li {
+      margin-top: 6px;
+    }
+
+    /* Footer Disclaimer */
+    .page-footer {
+      border-top: 1px solid var(--border-muted);
+      padding-top: 16px;
+      font-size: 12px;
+      color: var(--ink-muted);
+      line-height: 1.7;
+    }
+
+    /* Mobile Stacked Card-Table */
+    @media (max-width: 860px) {
+      .page-shell {
+        padding: 18px 14px 44px;
+      }
+
+      .hero-header {
+        padding: 20px 18px;
+      }
+
+      .kpi-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .controls-panel {
+        padding: 14px 16px;
+      }
+
+      .search-sort-group {
+        justify-content: stretch;
+      }
+
+      .search-input {
+        flex: 1 1 100%;
+        min-width: 0;
+      }
+
+      .table-card {
+        background-color: transparent;
+        border: none;
+      }
+
+      table.company-table,
+      .company-table tbody,
+      .company-table tr,
+      .company-table td {
+        display: block;
+        width: 100%;
+      }
+
+      .company-table thead {
+        display: none;
+      }
+
+      .company-table tbody tr {
+        background-color: var(--bg-surface);
+        border: 1px solid var(--border-muted);
+        border-radius: var(--radius-md);
+        padding: 14px 16px;
+        margin-bottom: 12px;
+        position: relative;
+      }
+
+      .company-table tbody td {
+        padding: 6px 0;
+        border: none;
+      }
+
+      .company-table tbody td.col-star {
+        position: absolute;
+        top: 12px;
+        right: 12px;
+        width: auto;
+        padding: 0;
+      }
+
+      .company-table tbody td.col-name {
+        padding-right: 40px;
+        padding-bottom: 8px;
+        border-bottom: 1px solid var(--border-muted);
+        margin-bottom: 6px;
+      }
+
+      .company-table tbody td[data-label]::before {
+        content: attr(data-label);
+        display: inline-block;
+        width: 112px;
+        font-size: 11.5px;
+        font-weight: 700;
+        color: var(--ink-muted);
+        vertical-align: top;
+      }
+
+      .company-table tbody td.col-hq,
+      .company-table tbody td.col-start,
+      .company-table tbody td.col-salary,
+      .company-table tbody td.col-overtime,
+      .company-table tbody td.col-points,
+      .company-table tbody td.col-tier {
+        display: grid;
+        grid-template-columns: 112px 1fr;
+        gap: 8px;
+        align-items: start;
+      }
+
+      .company-table tbody td.col-points::before,
+      .company-table tbody td.col-tier::before {
+        padding-top: 2px;
+      }
+
+      .strategy-section {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        transition: none !important;
+      }
+    }
+
+    /* Clean Print Styles */
+    @media print {
+      body {
+        background-color: #FFFFFF;
+        font-size: 11pt;
+      }
+
+      .page-shell {
+        max-width: 100%;
+        padding: 0;
+      }
+
+      .controls-panel,
+      .col-star,
+      .star-btn {
+        display: none !important;
+      }
+
+      .hero-header,
+      .table-card,
+      .note-box,
+      .strategy-panel {
+        border-color: #CBD5E1;
+        break-inside: avoid-page;
+      }
+
+      .company-table tbody tr {
+        break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page-shell">
+    <header class="hero-header">
+      <h1 class="hero-title">28卒・韓国語（TOPIK 5級）を活かせる 1都3県ホワイト企業リスト</h1>
+      <ul class="profile-strip" aria-label="想定就活生プロフィール">
+        <li class="profile-tag">28卒（2026年12月時点）</li>
+        <li class="profile-tag">中央大学・文系</li>
+        <li class="profile-tag">TOEIC 700〜800</li>
+        <li class="profile-tag">TOPIK 5級</li>
+        <li class="profile-tag">1都3県・ホワイト志向</li>
+      </ul>
+      <p class="positioning-note">
+        「K-POP・コスメ・旅行」などの人気集中かつ激務になりやすい領域ではなく、待遇・休日・定着率に優れたBtoB大手・専門商社・物流・IT・金融から韓国とのビジネス接点が大きい企業を厳選しました。<br>
+        TOEIC 700〜800の英語基礎力にTOPIK 5級を掛け合わせることで、「英語（公用語）＋韓国語（東アジアの重要取引先対応）の両輪が回るトリリンガル文系人材」として高い評価を狙えます。
+      </p>
+
+      <div class="kpi-grid" aria-live="polite">
+        <div class="kpi-card">
+          <span class="kpi-label">表示中の企業数</span>
+          <span class="kpi-value"><span id="kpi-count">22</span><span class="kpi-unit">社</span></span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-label">平均年収の目安（表示平均）</span>
+          <span class="kpi-value"><span id="kpi-salary">845</span><span class="kpi-unit">万円</span></span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-label">月残業20h以下目安</span>
+          <span class="kpi-value"><span id="kpi-low-ot">16</span><span class="kpi-unit">社</span></span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-label">気になる（★）登録</span>
+          <span class="kpi-value"><span id="kpi-bookmarks">0</span><span class="kpi-unit">社</span></span>
+        </div>
+      </div>
+    </header>
+
+    <section class="controls-panel" aria-label="絞り込み・並び替えツール">
+      <div class="category-tabs" role="tablist" aria-label="業界カテゴリー">
+        <button type="button" class="tab-btn is-active" role="tab" aria-selected="true" data-cat="all">すべて<span class="tab-count">(22)</span></button>
+        <button type="button" class="tab-btn" role="tab" aria-selected="false" data-cat="専門商社">専門商社<span class="tab-count">(8)</span></button>
+        <button type="button" class="tab-btn" role="tab" aria-selected="false" data-cat="倉庫・物流・空港">倉庫・物流・空港<span class="tab-count">(6)</span></button>
+        <button type="button" class="tab-btn" role="tab" aria-selected="false" data-cat="IT・カード">IT・カード<span class="tab-count">(4)</span></button>
+        <button type="button" class="tab-btn" role="tab" aria-selected="false" data-cat="メーカー・食品">メーカー・食品<span class="tab-count">(4)</span></button>
+      </div>
+
+      <div class="filter-row">
+        <div class="chip-group" role="group" aria-label="条件フィルター">
+          <button type="button" class="chip-btn chip-teal" id="filter-low-ot" aria-pressed="false">残業20h以下目安</button>
+          <button type="button" class="chip-btn chip-teal" id="filter-area" aria-pressed="false">転勤なし・エリア職あり</button>
+          <button type="button" class="chip-btn" id="filter-hidden" aria-pressed="false">穴場・狙い目</button>
+          <button type="button" class="chip-btn chip-star" id="filter-starred" aria-pressed="false">★ 気になるのみ</button>
+        </div>
+
+        <div class="search-sort-group">
+          <input type="search" id="search-input" class="search-input" placeholder="企業名・事業・キーワードで絞り込み" aria-label="企業名やキーワードで検索">
+          <select id="sort-select" class="sort-select" aria-label="並び替え">
+            <option value="recommended">おすすめ順</option>
+            <option value="salary-desc">平均年収が高い順</option>
+            <option value="start-desc">初任給が高い順</option>
+            <option value="ot-asc">残業が少ない順</option>
+          </select>
+          <button type="button" id="reset-btn" class="reset-btn">リセット</button>
+        </div>
+      </div>
+    </section>
+
+    <main>
+      <div class="table-card">
+        <div class="table-wrap">
+          <table class="company-table" aria-label="韓国語を活かせる1都3県ホワイト企業一覧">
+            <thead>
+              <tr>
+                <th class="col-star" scope="col" aria-label="気になる登録">★</th>
+                <th class="col-name" scope="col">企業名・業界</th>
+                <th class="col-hq" scope="col">本社</th>
+                <th class="col-start" scope="col" data-sort-col="start-desc">大卒初任給（月）</th>
+                <th class="col-salary" scope="col" data-sort-col="salary-desc">平均年収</th>
+                <th class="col-overtime" scope="col" data-sort-col="ot-asc">月平均残業</th>
+                <th class="col-points" scope="col">韓国との接点・ホワイトポイント</th>
+                <th class="col-tier" scope="col">中央大目安</th>
+              </tr>
+            </thead>
+            <tbody id="company-tbody"></tbody>
+          </table>
+        </div>
+        <div id="empty-state" class="empty-state" hidden>
+          <p>条件に一致する企業が見つかりませんでした。</p>
+          <button type="button" id="empty-reset-btn" class="reset-btn">絞り込みをリセットする</button>
+        </div>
+      </div>
+
+      <aside class="note-box" aria-label="補足企業メモ">
+        <strong>補足・個別確認おすすめ枠：株式会社ネクソン（NEXON）</strong> —
+        東京本社、平均年収約910万円、月残業10〜20時間前後と非常にホワイトな環境で、韓国本社・開発拠点との連携機会も豊富です。ただし新卒の定期一括採用枠が少数かつポジション別の募集となる年があるため、新卒採用ページで募集状況を個別に確認してください。
+      </aside>
+
+      <section class="strategy-section" aria-label="28卒アクションプランと面接アピール戦略">
+        <div class="strategy-panel">
+          <h2 class="section-heading">28卒アクションプラン（2026年12月〜）</h2>
+          <ol class="step-list">
+            <li class="step-item">
+              <span class="step-num">01</span>
+              <div>
+                <p class="step-title">冬インターン・早期選考を今すぐ押さえる</p>
+                <p class="step-desc">専門商社（長瀬産業・稲畑産業・伯東・加賀電子・マクニカ）やカード・物流大手は、冬季インターン参加から早期選考ルートが開くケースが多く、12月〜1月の動き出しが鍵になります。</p>
+              </div>
+            </li>
+            <li class="step-item">
+              <span class="step-num">02</span>
+              <div>
+                <p class="step-title">併願ポートフォリオを組む</p>
+                <p class="step-desc">中央大文系の実績を踏まえ、「挑戦 3〜4社 ＋ 適正（専門商社・金融・素材）7〜8社 ＋ 有力・穴場 4〜5社」のバランスでエントリーすると、1都3県ホワイトの内定確度が一気に高まります。</p>
+              </div>
+            </li>
+            <li class="step-item">
+              <span class="step-num">03</span>
+              <div>
+                <p class="step-title">1都3県を守るためのコース確認を徹底する</p>
+                <p class="step-desc">全国転勤を避けたい場合は、JCB（転勤なし基幹職）、三菱倉庫（エリア総合職）、三井倉庫HD（地域職）、日本空港ビルデング、LINEヤフー、東陽テクニカなど首都圏固定枠の有無を応募前に確認しましょう。</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+
+        <div class="strategy-panel">
+          <h2 class="section-heading">面接・ガクチカでの切り口例</h2>
+          <blockquote class="pitch-quote">
+            「ビジネス公用語である英語（TOEIC 700〜800）をベースに、日本にとって最重要の貿易・協業パートナーの一つである韓国企業とも現地語（TOPIK 5級）で直接信頼関係を築き、商流やプロジェクトを円滑に前に進めることができます。」
+          </blockquote>
+          <ul class="pitch-tips">
+            <li>「韓国語を使いたい」ではなく、<strong>目標を立ててTOPIK 5級までやり切った継続力（ガクチカ）</strong>とビジネス貢献をセットで語る。</li>
+            <li>TOEICが700台前半であれば、本選考までに<strong>800点超え</strong>を取っておくと楽天グループや上位専門商社の書類通過がさらに安定します。</li>
+            <li>BtoB企業では「韓国ニュースや現地業界動向を一次情報で追える点」も大きな差別化になります。</li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer class="page-footer">
+      ※ 本ページの初任給・平均年収・月平均残業時間は、各社の有価証券報告書、新卒採用募集要項、公開データ等をもとにした参考目安です。採用年度、コース区分（全国総合職・エリア職・固定残業の有無）、配属部署により実際の条件は異なりますので、必ず最新の公式募集要項をご確認ください。
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      const STORAGE_KEY = "shukatsu_28_topik5_bookmarks";
+
+      const COMPANIES = [
+        {
+          id: "nagase",
+          rank: 1,
+          name: "長瀬産業",
+          category: "専門商社",
+          hq: "東京",
+          startText: "33.0万円",
+          startNote: "大卒総合職",
+          startSort: 33.0,
+          salaryText: "約1,140〜1,190万円",
+          salaryNote: "有報ベース",
+          salarySort: 1165,
+          otText: "15〜20時間",
+          otSort: 17.5,
+          lowOt: true,
+          areaTrack: false,
+          hiddenGem: false,
+          points: "化学品・電子材料トップ。韓国法人あり、ホワイト500常連の超高待遇企業。",
+          tierText: "挑戦〜適正",
+          tierClass: "tier-challenge",
+          extraTag: ""
+        },
+        {
+          id: "kanematsu",
+          rank: 2,
+          name: "兼松",
+          category: "専門商社",
+          hq: "東京",
+          startText: "29.0〜32.0万円",
+          startNote: "コースにより異なる",
+          startSort: 30.5,
+          salaryText: "約1,000〜1,200万円",
+          salaryNote: "準大手総合商社水準",
+          salarySort: 1100,
+          otText: "17〜22時間",
+          otSort: 19.5,
+          lowOt: true,
+          areaTrack: false,
+          hiddenGem: false,
+          points: "電子・食料・素材の準大手商社。韓国兼松あり、幅広い商材で語学が活きる。",
+          tierText: "挑戦",
+          tierClass: "tier-challenge",
+          extraTag: ""
+        },
+        {
+          id: "inabata",
+          rank: 3,
+          name: "稲畑産業",
+          category: "専門商社",
+          hq: "東京・大阪",
+          startText: "32.0万円",
+          startNote: "スタッフ職（総合）",
+          startSort: 32.0,
+          salaryText: "約940〜980万円",
+          salaryNote: "有報・公開目安",
+          salarySort: 960,
+          otText: "14〜20時間",
+          otSort: 17.0,
+          lowOt: true,
+          areaTrack: false,
+          hiddenGem: false,
+          points: "住友化学系、情報電子・化学品に強い。韓国法人あり、有休取得もしやすい。",
+          tierText: "適正",
+          tierClass: "tier-fit",
+          extraTag: ""
+        },
+        {
+          id: "hakuto",
+          rank: 4,
+          name: "伯東",
+          category: "専門商社",
+          hq: "東京",
+          startText: "30万円台",
+          startNote: "大幅ベースアップ実施",
+          startSort: 30.0,
+          salaryText: "約945〜970万円",
+          salaryNote: "有報・公開目安",
+          salarySort: 958,
+          otText: "6〜20時間",
+          otSort: 13.0,
+          lowOt: true,
+          areaTrack: false,
+          hiddenGem: true,
+          points: "半導体・電子部品・工業薬品。韓国伯東あり、初任給大幅アップでコスパ抜群。",
+          tierText: "適正",
+          tierClass: "tier-fit",
+          extraTag: "穴場"
+        },
+        {
+          id: "toyo",
+          rank: 5,
+          name: "東陽テクニカ",
+          category: "専門商社",
+          hq: "東京",
+          startText: "25.6万円",
+          startNote: "大卒・実働7h制",
+          startSort: 25.6,
+          salaryText: "約913万円",
+          salaryNote: "有報ベース",
+          salarySort: 913,
+          otText: "約20時間",
+          otSort: 20.0,
+          lowOt: true,
+          areaTrack: true,
+          hiddenGem: true,
+          points: "計測・半導体評価機器の専門商社。所定労働7時間、転勤負担が少なめで文系営業も活躍。",
+          tierText: "適正",
+          tierClass: "tier-fit",
+          extraTag: "穴場・転勤少"
+        },
+        {
+          id: "kaga",
+          rank: 6,
+          name: "加賀電子",
+          category: "専門商社",
+          hq: "東京",
+          startText: "28.0万円",
+          startNote: "大卒総合職",
+          startSort: 28.0,
+          salaryText: "約850〜900万円",
+          salaryNote: "公開データ目安",
+          salarySort: 875,
+          otText: "12〜14時間",
+          otSort: 13.0,
+          lowOt: true,
+          areaTrack: false,
+          hiddenGem: true,
+          points: "独立系エレクトロニクス商社。韓国加賀電子あり、残業が非常に少ない狙い目枠。",
+          tierText: "有力",
+          tierClass: "tier-likely",
+          extraTag: "穴場"
+        },
+        {
+          id: "meiwa",
+          rank: 7,
+          name: "明和産業",
+          category: "専門商社",
+          hq: "東京",
+          startText: "25.0万円",
+          startNote: "大卒総合職",
+          startSort: 25.0,
+          salaryText: "約810〜930万円",
+          salaryNote: "有報ベース",
+          salarySort: 870,
+          otText: "約10時間",
+          otSort: 10.0,
+          lowOt: true,
+          areaTrack: false,
+          hiddenGem: true,
+          points: "三菱系化学品専門商社。東アジア取引が強く、残業月10時間水準の超ホワイト環境。",
+          tierText: "有力",
+          tierClass: "tier-likely",
+          extraTag: "穴場"
+        },
+        {
+          id: "macnica",
+          rank: 8,
+          name: "マクニカ",
+          category: "専門商社",
+          hq: "横浜",
+          startText: "約30.0万円",
+          startNote: "固定残業含む",
+          startSort: 30.0,
+          salaryText: "約650〜800万円",
+          salaryNote: "事業会社（※HD約1,750万円）",
+          salarySort: 725,
+          otText: "約19時間",
+          otSort: 19.0,
+          lowOt: true,
+          areaTrack: false,
+          hiddenGem: false,
+          points: "半導体・AI商社国内トップ。韓国法人あり、横浜本社で若手の裁量も大きい。",
+          tierText: "適正",
+          tierClass: "tier-fit",
+          extraTag: ""
+        },
+        {
+          id: "mitsubishi-soko",
+          rank: 9,
+          name: "三菱倉庫",
+          category: "倉庫・物流・空港",
+          hq: "東京",
+          startText: "28.5万円",
+          startNote: "エリア総合職 26.8万円",
+          startSort: 28.5,
+          salaryText: "約943万円",
+          salaryNote: "有報ベース",
+          salarySort: 943,
+          otText: "約14.5時間",
+          otSort: 14.5,
+          lowOt: true,
+          areaTrack: true,
+          hiddenGem: false,
+          points: "所定労働7時間・エリア総合職あり。日韓国際物流も扱う財閥系超ホワイト筆頭。",
+          tierText: "挑戦",
+          tierClass: "tier-challenge",
+          extraTag: "エリア職あり"
+        },
+        {
+          id: "mitsui-soko",
+          rank: 10,
+          name: "三井倉庫HD",
+          category: "倉庫・物流・空港",
+          hq: "東京",
+          startText: "28.5万円",
+          startNote: "地域職 23.7万円",
+          startSort: 28.5,
+          salaryText: "約847万円",
+          salaryNote: "有報ベース",
+          salarySort: 847,
+          otText: "19〜29時間",
+          otSort: 24.0,
+          lowOt: false,
+          areaTrack: true,
+          hiddenGem: false,
+          points: "財閥系総合物流。韓国法人あり、勤務地を限定できる地域職コースを選択可能。",
+          tierText: "適正",
+          tierClass: "tier-fit",
+          extraTag: "地域職あり"
+        },
+        {
+          id: "haneda",
+          rank: 11,
+          name: "日本空港ビルデング",
+          category: "倉庫・物流・空港",
+          hq: "東京（羽田）",
+          startText: "29.2万円",
+          startNote: "大卒総合職",
+          startSort: 29.2,
+          salaryText: "約800〜860万円",
+          salaryNote: "公開データ目安",
+          salarySort: 830,
+          otText: "部署による（管理良好）",
+          otSort: 18.0,
+          lowOt: true,
+          areaTrack: true,
+          hiddenGem: false,
+          points: "羽田空港ターミナル運営・免税店。訪日韓国人客の比重が大きく、東京固定勤務が魅力。",
+          tierText: "挑戦〜適正",
+          tierClass: "tier-challenge",
+          extraTag: "東京固定"
+        },
+        {
+          id: "yusen",
+          rank: 12,
+          name: "郵船ロジスティクス",
+          category: "倉庫・物流・空港",
+          hq: "東京",
+          startText: "28.3万円",
+          startNote: "大卒・院卒共通",
+          startSort: 28.3,
+          salaryText: "約700万円前後",
+          salaryNote: "総合職公開目安",
+          salarySort: 700,
+          otText: "約23.6時間",
+          otSort: 23.6,
+          lowOt: false,
+          areaTrack: false,
+          hiddenGem: false,
+          points: "日本郵船系グローバルフォワーダー。韓国法人あり、英語×韓国語が実務に直結。",
+          tierText: "適正",
+          tierClass: "tier-fit",
+          extraTag: ""
+        },
+        {
+          id: "nissin",
+          rank: 13,
+          name: "日新",
+          category: "倉庫・物流・空港",
+          hq: "横浜",
+          startText: "約24.2万円〜",
+          startNote: "大卒総合職",
+          startSort: 24.2,
+          salaryText: "約710〜715万円",
+          salaryNote: "有報ベース",
+          salarySort: 712,
+          otText: "23.5〜25.5時間",
+          otSort: 24.5,
+          lowOt: false,
+          areaTrack: false,
+          hiddenGem: false,
+          points: "横浜本社の東証プライム上場の総合物流。韓国法人あり、堅実な社風。",
+          tierText: "有力",
+          tierClass: "tier-likely",
+          extraTag: ""
+        },
+        {
+          id: "kwe",
+          rank: 14,
+          name: "近鉄エクスプレス",
+          category: "倉庫・物流・空港",
+          hq: "東京",
+          startText: "20〜22万円台",
+          startNote: "賞与年3回（決算含む）",
+          startSort: 21.5,
+          salaryText: "約610〜620万円",
+          salaryNote: "公開データ目安",
+          salarySort: 615,
+          otText: "16〜17時間",
+          otSort: 16.5,
+          lowOt: true,
+          areaTrack: false,
+          hiddenGem: false,
+          points: "グローバル航空フォワーダー。韓国法人あり、物流業界の中でも残業少なめ。",
+          tierText: "有力",
+          tierClass: "tier-likely",
+          extraTag: ""
+        },
+        {
+          id: "lycorp",
+          rank: 15,
+          name: "LINEヤフー",
+          category: "IT・カード",
+          hq: "東京",
+          startText: "31.4〜33.6万円",
+          startNote: "ビジネス・企画職目安",
+          startSort: 32.5,
+          salaryText: "約900万円",
+          salaryNote: "有報ベース",
+          salarySort: 900,
+          otText: "15〜25時間",
+          otSort: 20.0,
+          lowOt: true,
+          areaTrack: true,
+          hiddenGem: false,
+          points: "NAVER・韓国との協業が最多クラス。リモート・フレックス充実、東京固定勤務。",
+          tierText: "挑戦",
+          tierClass: "tier-challenge",
+          extraTag: "東京固定"
+        },
+        {
+          id: "rakuten",
+          rank: 16,
+          name: "楽天グループ",
+          category: "IT・カード",
+          hq: "東京",
+          startText: "35.0万円",
+          startNote: "ビジネス総合（固定残業込）",
+          startSort: 35.0,
+          salaryText: "約820〜850万円",
+          salaryNote: "有報ベース",
+          salarySort: 835,
+          otText: "22〜35時間",
+          otSort: 28.5,
+          lowOt: false,
+          areaTrack: true,
+          hiddenGem: false,
+          points: "英語公用語（TOEIC 800あると有利）。韓国越境ビジネスも展開、東京勤務中心。",
+          tierText: "適正",
+          tierClass: "tier-fit",
+          extraTag: "東京中心"
+        },
+        {
+          id: "jcb",
+          rank: 17,
+          name: "JCB",
+          category: "IT・カード",
+          hq: "東京",
+          startText: "30.0万円",
+          startNote: "転勤なし基幹職 27.0万円",
+          startSort: 30.0,
+          salaryText: "約680〜700万円前後",
+          salaryNote: "公開・口コミ目安",
+          salarySort: 690,
+          otText: "20〜23時間",
+          otSort: 21.5,
+          lowOt: false,
+          areaTrack: true,
+          hiddenGem: false,
+          points: "日本発の国際カードブランド。韓国加盟店・インバウンド決済、転勤なし基幹職あり。",
+          tierText: "挑戦〜適正",
+          tierClass: "tier-challenge",
+          extraTag: "転勤なし枠あり"
+        },
+        {
+          id: "smcc",
+          rank: 18,
+          name: "三井住友カード",
+          category: "IT・カード",
+          hq: "東京",
+          startText: "30.0万円",
+          startNote: "基幹職（大卒・院卒共通）",
+          startSort: 30.0,
+          salaryText: "約630〜645万円前後",
+          salaryNote: "公開・口コミ目安",
+          salarySort: 638,
+          otText: "17〜18時間",
+          otSort: 17.5,
+          lowOt: true,
+          areaTrack: true,
+          hiddenGem: false,
+          points: "SMBC系ホワイト金融。キャッシュレス・訪日決済事業が伸長、残業も少なめ。",
+          tierText: "適正",
+          tierClass: "tier-fit",
+          extraTag: "首都圏中心"
+        },
+        {
+          id: "tok",
+          rank: 19,
+          name: "東京応化工業",
+          category: "メーカー・食品",
+          hq: "川崎",
+          startText: "27.7〜28.9万円",
+          startNote: "手当含む目安",
+          startSort: 28.3,
+          salaryText: "約850〜970万円",
+          salaryNote: "賞与高水準",
+          salarySort: 910,
+          otText: "15〜17時間",
+          otSort: 16.0,
+          lowOt: true,
+          areaTrack: false,
+          hiddenGem: true,
+          points: "フォトレジスト世界首位。サムスン・SKが主要顧客、韓国法人あり、賞与が非常に高い。",
+          tierText: "適正",
+          tierClass: "tier-fit",
+          extraTag: "穴場"
+        },
+        {
+          id: "agc",
+          rank: 20,
+          name: "AGC",
+          category: "メーカー・食品",
+          hq: "東京",
+          startText: "約30.6万円",
+          startNote: "大卒基幹職",
+          startSort: 30.6,
+          salaryText: "約880〜905万円",
+          salaryNote: "有報ベース",
+          salarySort: 893,
+          otText: "18〜26時間",
+          otSort: 22.0,
+          lowOt: false,
+          areaTrack: false,
+          hiddenGem: false,
+          points: "ガラス・電子素材大手。韓国法人を大規模展開、コアタイムなしフレックス導入。",
+          tierText: "挑戦",
+          tierClass: "tier-challenge",
+          extraTag: ""
+        },
+        {
+          id: "resonac",
+          rank: 21,
+          name: "レゾナック",
+          category: "メーカー・食品",
+          hq: "東京",
+          startText: "26.5〜28.0万円",
+          startNote: "大卒総合職",
+          startSort: 27.3,
+          salaryText: "約660〜730万円",
+          salaryNote: "単体目安（※HD約1,026万円）",
+          salarySort: 695,
+          otText: "22〜24時間",
+          otSort: 23.0,
+          lowOt: false,
+          areaTrack: false,
+          hiddenGem: false,
+          points: "半導体後工程材料で世界トップ級。韓国の半導体メーカーが中核顧客。",
+          tierText: "適正",
+          tierClass: "tier-fit",
+          extraTag: ""
+        },
+        {
+          id: "lotte",
+          rank: 22,
+          name: "ロッテ（日本本社）",
+          category: "メーカー・食品",
+          hq: "東京",
+          startText: "27.2万円",
+          startNote: "大卒総合職",
+          startSort: 27.2,
+          salaryText: "約580〜620万円",
+          salaryNote: "食品業界で高水準",
+          salarySort: 600,
+          otText: "15〜20時間",
+          otSort: 17.5,
+          lowOt: true,
+          areaTrack: false,
+          hiddenGem: false,
+          points: "日韓グループシナジー。食品業界のホワイト優良企業で、中央大の採用実績も良好。",
+          tierText: "適正〜有力",
+          tierClass: "tier-likely",
+          extraTag: ""
+        }
+      ];
+
+      function loadBookmarks() {
+        try {
+          const raw = localStorage.getItem(STORAGE_KEY);
+          if (!raw) return new Set();
+          const parsed = JSON.parse(raw);
+          return Array.isArray(parsed) ? new Set(parsed) : new Set();
+        } catch (err) {
+          return new Set();
+        }
+      }
+
+      function saveBookmarks(set) {
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(Array.from(set)));
+        } catch (err) {
+          // Ignore storage write failures in private browsing
+        }
+      }
+
+      const state = {
+        category: "all",
+        lowOtOnly: false,
+        areaOnly: false,
+        hiddenOnly: false,
+        starredOnly: false,
+        search: "",
+        sort: "recommended",
+        bookmarks: loadBookmarks()
+      };
+
+      const tbody = document.getElementById("company-tbody");
+      const emptyState = document.getElementById("empty-state");
+      const kpiCount = document.getElementById("kpi-count");
+      const kpiSalary = document.getElementById("kpi-salary");
+      const kpiLowOt = document.getElementById("kpi-low-ot");
+      const kpiBookmarks = document.getElementById("kpi-bookmarks");
+
+      const tabBtns = document.querySelectorAll(".tab-btn");
+      const btnLowOt = document.getElementById("filter-low-ot");
+      const btnArea = document.getElementById("filter-area");
+      const btnHidden = document.getElementById("filter-hidden");
+      const btnStarred = document.getElementById("filter-starred");
+      const searchInput = document.getElementById("search-input");
+      const sortSelect = document.getElementById("sort-select");
+      const resetBtn = document.getElementById("reset-btn");
+      const emptyResetBtn = document.getElementById("empty-reset-btn");
+      const sortableHeaders = document.querySelectorAll("th[data-sort-col]");
+
+      function escapeHtml(str) {
+        return String(str)
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;")
+          .replace(/"/g, "&quot;")
+          .replace(/'/g, "&#39;");
+      }
+
+      function getFilteredCompanies() {
+        const q = state.search.trim().toLowerCase();
+        const list = COMPANIES.filter(function (c) {
+          if (state.category !== "all" && c.category !== state.category) return false;
+          if (state.lowOtOnly && !c.lowOt) return false;
+          if (state.areaOnly && !c.areaTrack) return false;
+          if (state.hiddenOnly && !c.hiddenGem) return false;
+          if (state.starredOnly && !state.bookmarks.has(c.id)) return false;
+          if (q) {
+            const haystack = (
+              c.name + " " + c.category + " " + c.hq + " " + c.points + " " + c.tierText + " " + c.extraTag
+            ).toLowerCase();
+            if (haystack.indexOf(q) === -1) return false;
+          }
+          return true;
+        });
+
+        list.sort(function (a, b) {
+          if (state.sort === "salary-desc") return b.salarySort - a.salarySort;
+          if (state.sort === "start-desc") return b.startSort - a.startSort;
+          if (state.sort === "ot-asc") return a.otSort - b.otSort;
+          return a.rank - b.rank;
+        });
+
+        return list;
+      }
+
+      function updateKpis(filtered) {
+        kpiCount.textContent = String(filtered.length);
+        kpiBookmarks.textContent = String(state.bookmarks.size);
+
+        if (filtered.length === 0) {
+          kpiSalary.textContent = "—";
+          kpiLowOt.textContent = "0";
+          return;
+        }
+
+        const totalSalary = filtered.reduce(function (sum, item) {
+          return sum + item.salarySort;
+        }, 0);
+        const avgSalary = Math.round(totalSalary / filtered.length);
+        const lowOtCount = filtered.filter(function (item) {
+          return item.lowOt;
+        }).length;
+
+        kpiSalary.textContent = avgSalary.toLocaleString("ja-JP");
+        kpiLowOt.textContent = String(lowOtCount);
+      }
+
+      function updateHeaderSortHighlight() {
+        sortableHeaders.forEach(function (th) {
+          if (th.getAttribute("data-sort-col") === state.sort) {
+            th.classList.add("is-sorted");
+          } else {
+            th.classList.remove("is-sorted");
+          }
+        });
+      }
+
+      function render() {
+        const filtered = getFilteredCompanies();
+        updateKpis(filtered);
+        updateHeaderSortHighlight();
+
+        if (filtered.length === 0) {
+          tbody.innerHTML = "";
+          emptyState.hidden = false;
+          return;
+        }
+
+        emptyState.hidden = true;
+        const rowsHtml = filtered.map(function (c) {
+          const isStarred = state.bookmarks.has(c.id);
+          const otPct = Math.min(100, Math.max(10, Math.round((c.otSort / 35) * 100)));
+          const otFillClass = c.otSort <= 17.5 ? "is-low" : (c.otSort >= 24 ? "is-high" : "");
+          const extraHtml = c.extraTag
+            ? '<span class="feature-pill">' + escapeHtml(c.extraTag) + "</span>"
+            : "";
+
+          return (
+            '<tr class="' + (isStarred ? "is-bookmarked" : "") + '" data-id="' + escapeHtml(c.id) + '">' +
+              '<td class="col-star">' +
+                '<button type="button" class="star-btn" data-star-id="' + escapeHtml(c.id) + '" aria-pressed="' + (isStarred ? "true" : "false") + '" aria-label="' + escapeHtml(c.name) + 'を気になるリストに登録">' +
+                  (isStarred ? "★" : "☆") +
+                "</button>" +
+              "</td>" +
+              '<td class="col-name">' +
+                '<span class="company-name">' + escapeHtml(c.name) + "</span>" +
+                '<span class="cat-pill">' + escapeHtml(c.category) + "</span>" +
+              "</td>" +
+              '<td class="col-hq" data-label="本社">' + escapeHtml(c.hq) + "</td>" +
+              '<td class="col-start" data-label="大卒初任給">' +
+                '<span class="num-main">' + escapeHtml(c.startText) + "</span>" +
+                '<span class="num-sub">' + escapeHtml(c.startNote) + "</span>" +
+              "</td>" +
+              '<td class="col-salary" data-label="平均年収">' +
+                '<span class="num-main">' + escapeHtml(c.salaryText) + "</span>" +
+                '<span class="num-sub">' + escapeHtml(c.salaryNote) + "</span>" +
+              "</td>" +
+              '<td class="col-overtime" data-label="月平均残業">' +
+                '<span class="ot-text">' + escapeHtml(c.otText) + "</span>" +
+                '<div class="ot-track" aria-hidden="true"><div class="ot-fill ' + otFillClass + '" style="width:' + otPct + '%"></div></div>' +
+              "</td>" +
+              '<td class="col-points" data-label="韓国接点・特徴">' +
+                '<p class="points-text">' + escapeHtml(c.points) + "</p>" +
+              "</td>" +
+              '<td class="col-tier" data-label="中央大目安">' +
+                '<div class="badge-stack">' +
+                  '<span class="tier-badge ' + escapeHtml(c.tierClass) + '">' + escapeHtml(c.tierText) + "</span>" +
+                  extraHtml +
+                "</div>" +
+              "</td>" +
+            "</tr>"
+          );
+        }).join("");
+
+        tbody.innerHTML = rowsHtml;
+      }
+
+      function resetAllFilters() {
+        state.category = "all";
+        state.lowOtOnly = false;
+        state.areaOnly = false;
+        state.hiddenOnly = false;
+        state.starredOnly = false;
+        state.search = "";
+        state.sort = "recommended";
+
+        tabBtns.forEach(function (btn) {
+          const isAll = btn.getAttribute("data-cat") === "all";
+          btn.classList.toggle("is-active", isAll);
+          btn.setAttribute("aria-selected", isAll ? "true" : "false");
+        });
+
+        [btnLowOt, btnArea, btnHidden, btnStarred].forEach(function (btn) {
+          btn.setAttribute("aria-pressed", "false");
+        });
+
+        searchInput.value = "";
+        sortSelect.value = "recommended";
+        render();
+      }
+
+      tabBtns.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          const selected = btn.getAttribute("data-cat");
+          state.category = selected;
+          tabBtns.forEach(function (other) {
+            const active = other === btn;
+            other.classList.toggle("is-active", active);
+            other.setAttribute("aria-selected", active ? "true" : "false");
+          });
+          render();
+        });
+      });
+
+      function bindToggle(btn, stateKey) {
+        btn.addEventListener("click", function () {
+          state[stateKey] = !state[stateKey];
+          btn.setAttribute("aria-pressed", state[stateKey] ? "true" : "false");
+          render();
+        });
+      }
+
+      bindToggle(btnLowOt, "lowOtOnly");
+      bindToggle(btnArea, "areaOnly");
+      bindToggle(btnHidden, "hiddenOnly");
+      bindToggle(btnStarred, "starredOnly");
+
+      searchInput.addEventListener("input", function (e) {
+        state.search = e.target.value;
+        render();
+      });
+
+      sortSelect.addEventListener("change", function (e) {
+        state.sort = e.target.value;
+        render();
+      });
+
+      resetBtn.addEventListener("click", resetAllFilters);
+      emptyResetBtn.addEventListener("click", resetAllFilters);
+
+      tbody.addEventListener("click", function (e) {
+        const starBtn = e.target.closest("[data-star-id]");
+        if (!starBtn) return;
+        const id = starBtn.getAttribute("data-star-id");
+        if (state.bookmarks.has(id)) {
+          state.bookmarks.delete(id);
+        } else {
+          state.bookmarks.add(id);
+        }
+        saveBookmarks(state.bookmarks);
+        render();
+      });
+
+      render();
+    })();
+  </script>
+</body>
+</html>
